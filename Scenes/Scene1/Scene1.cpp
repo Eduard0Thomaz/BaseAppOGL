@@ -34,7 +34,6 @@ Scene1::Scene1()
 	// Cria o gerenciador de texturas
 	pTextures = NULL;
 	//pTextures = new CTextures();
-	
 
 	// Cria as primitivas
 	sphere.generateSphere(0.75);
@@ -258,13 +257,24 @@ void Scene1::DrawTree(glm::vec3 pos, glm::vec3 size)
 
 void Scene1::DrawSnowManBase(glm::vec3 pos, glm::vec3 size)
 {
+
+	// Pega o tempo atual em segundos
+	float tempo = pTimer ? (pTimer->GetTime() / 1000.0f) : 0.0f;
+
+	// Cria o ângulo oscilante
+	float balanco = glm::sin(tempo) * 45.0f;
+
 	// Corpo
 	glm::mat4 model = glm::mat4(1.0);
 	model = glm::translate(model, pos);
 	model = glm::scale(model, size);
 
 	model = glm::translate(model, glm::vec3(0.0f, 0.2f, 0.0f));
-	model = glm::rotate(model, glm::radians(45.0f),glm::vec3(0.0f, 0.0f, 1.0f));
+	
+	// Gira o boneco em 30* e balança ele no eixo Z
+	model = glm::rotate(model, glm::radians(30.0f), glm::vec3(0.0f, 1.0f, 0.0f));
+	model = glm::rotate(model, glm::radians(balanco), glm::vec3(0.0f, 0.0f, 1.0f));
+
 	pShader->SetMat4("model", model);
 	pShader->SetVec4("Color", glm::vec4(1.0, 1.0, 1.0, 1.0));
 	sphere.render();
@@ -314,15 +324,15 @@ void Scene1::DrawSnowManBase(glm::vec3 pos, glm::vec3 size)
 	sphere.render();
 
 	// Chapéu
-	model = glm::translate(model, glm::vec3(4.0f, 4.7f, -3.5f));
-	model = glm::scale(model, glm::vec3(12.0f, 1.3f, 7.0f));
+	model = glm::translate(model, glm::vec3(4.0f, 4.3f, -3.5f));
+	model = glm::scale(model, glm::vec3(12.0f, 1.5f, 7.0f));
 	pShader->SetVec4("Color", glm::vec4(0.0, 0.0, 0.0, 1.0));
 	pShader->SetMat4("model", model);
 	sphere.render();
 
-	model = glm::translate(model, glm::vec3(0.0f, 0.0f, 0.0f));
-	model = glm::scale(model, glm::vec3(1.0f, 4.0f, 1.0f));
-	pShader->SetVec4("Color", glm::vec4(0.2, 0.2, 0.2, 1.0));
+	model = glm::translate(model, glm::vec3(0.0f, 1.0f, 0.0f));
+	model = glm::scale(model, glm::vec3(1.0f, 3.0f, 1.0f));
+	pShader->SetVec4("Color", glm::vec4(0.0, 0.0, 0.0, 1.0));
 	pShader->SetMat4("model", model);
 	cylinder.render();
 }

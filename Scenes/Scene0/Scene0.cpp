@@ -24,18 +24,10 @@ Scene0::Scene0()
 	pShader->LoadShader("Grid", "Scenes/Common/grid.vert", "Scenes/Common/grid.frag");
 	pShader->LoadShader("Axis", "Scenes/Common/axis.vert", "Scenes/Common/axis.frag");
 	pShader->LoadShader("Text2D", "Scenes/Common/Text2D.vert", "Scenes/Common/Text2D.frag");
-	
-	pShader->LoadShader("SolidColor", "Scenes/Scene0/Solid.vert", 
-		"Scenes/Scene0/Solid.frag");
-
-	pShader->LoadShader("Color", "Scenes/Scene0/Color.vert",
-		"Scenes/Scene0/Color.frag");
-
-	pShader->LoadShader("TextureColor", "Scenes/Scene0/TextureColor.vert",
-		"Scenes/Scene0/TextureColor.frag");
-
-	pShader->LoadShader("Textured", "Scenes/Scene0/Textured.vert",
-		"Scenes/Scene0/Textured.frag");
+	pShader->LoadShader("SolidColor", "Scenes/Scene0/Solid.vert", "Scenes/Scene0/Solid.frag");
+	pShader->LoadShader("Color", "Scenes/Scene0/Color.vert", "Scenes/Scene0/Color.frag");
+	pShader->LoadShader("TextureColor", "Scenes/Scene0/TextureColor.vert", "Scenes/Scene0/TextureColor.frag");
+	pShader->LoadShader("Textured", "Scenes/Scene0/Textured.vert", "Scenes/Scene0/Textured.frag");
 
 
 	// Cria o gerenciador de grid e axis
