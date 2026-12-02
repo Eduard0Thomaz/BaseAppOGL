@@ -71,6 +71,15 @@ void CSceneManager::ProcessSceneInput(GLFWwindow* window, float deltaTime)
 	if (input.IsKeyJustPressed(GLFW_KEY_1))
 		ChangeScene(1);
 
+	if (input.IsKeyJustPressed(GLFW_KEY_2))
+		ChangeScene(2);
+
+	if (input.IsKeyJustPressed(GLFW_KEY_3))
+		ChangeScene(3);
+
+	if (input.IsKeyJustPressed(GLFW_KEY_4))
+		ChangeScene(4);
+
 	if (input.IsKeyJustPressed(GLFW_KEY_5))
 		ChangeScene(5);
 
@@ -108,6 +117,18 @@ void CSceneManager::ChangeScene(unsigned int _uiCurrentScene)
 
 	case 1:
 		this->Scene = new Scene1();
+		break;
+
+	case 2:
+		this->Scene = new Scene2();
+		break;
+
+	case 3:
+		this->Scene = new Scene3();
+		break;
+
+	case 4:
+		this->Scene = new Scene4();
 		break;
 
 	case 5:

@@ -64,6 +64,15 @@
     <ClCompile Include="Scenes\Scene1\Scene1.cpp">
       <Filter>Scenes\Scene1</Filter>
     </ClCompile>
+    <ClCompile Include="Scenes\Scene2\Scene2.cpp">
+      <Filter>Scenes\Scene2</Filter>
+    </ClCompile>
+    <ClCompile Include="Scenes\Scene3\Scene3.cpp">
+      <Filter>Scenes\Scene3</Filter>
+    </ClCompile>
+    <ClCompile Include="Scenes\Scene4\Scene4.cpp">
+      <Filter>Scenes\Scene4</Filter>
+    </ClCompile>
     <ClCompile Include="Scenes\Scene5\Scene5.cpp">
       <Filter>Scene5</Filter>
     </ClCompile>
@@ -150,6 +159,15 @@
     <ClInclude Include="Scenes\Scene1\Scene1.h">
       <Filter>Scenes\Scene1</Filter>
     </ClInclude>
+    <ClInclude Include="Scenes\Scene2\Scene2.h">
+      <Filter>Scenes\Scene2</Filter>
+    </ClInclude>
+    <ClInclude Include="Scenes\Scene3\Scene3.h">
+      <Filter>Scenes\Scene3</Filter>
+    </ClInclude>
+    <ClInclude Include="Scenes\Scene4\Scene4.h">
+      <Filter>Scenes\Scene4</Filter>
+    </ClInclude>
     <ClInclude Include="Scenes\Scene5\Scene5.h">
       <Filter>Scene5</Filter>
     </ClInclude>
@@ -209,6 +227,24 @@
     <None Include="Scenes\Scene1\Primitives.vert">
       <Filter>Scenes\Scene1</Filter>
     </None>
+    <None Include="Scenes\Scene2\Cubes.frag">
+      <Filter>Scenes\Scene2</Filter>
+    </None>
+    <None Include="Scenes\Scene2\Cubes.vert">
+      <Filter>Scenes\Scene2</Filter>
+    </None>
+    <None Include="Scenes\Scene3\Textured.frag">
+      <Filter>Scenes\Scene3</Filter>
+    </None>
+    <None Include="Scenes\Scene3\Textured.vert">
+      <Filter>Scenes\Scene3</Filter>
+    </None>
+    <None Include="Scenes\Scene4\Textured.frag">
+      <Filter>Scenes\Scene4</Filter>
+    </None>
+    <None Include="Scenes\Scene4\Textured.vert">
+      <Filter>Scenes\Scene4</Filter>
+    </None>
     <None Include="Scenes\Scene5\MultiTexture.frag">
       <Filter>Scene5</Filter>
     </None>
@@ -243,6 +279,15 @@
     </Filter>
     <Filter Include="Scenes\Scene1">
       <UniqueIdentifier>{2a0ee741-67b3-44c2-89e2-e769ba85edc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenes\Scene2">
+      <UniqueIdentifier>{a1b2c3d4-0000-4000-8000-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenes\Scene3">
+      <UniqueIdentifier>{a1b2c3d4-0000-4000-8000-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenes\Scene4">
+      <UniqueIdentifier>{a1b2c3d4-0000-4000-8000-000000000004}</UniqueIdentifier>
     </Filter>
     <Filter Include="Scene5">
       <UniqueIdentifier>{72cf47c9-871a-4589-8623-4a1da1b39065}</UniqueIdentifier>
